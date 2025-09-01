@@ -1,0 +1,24 @@
+
+yt-dlp -f "worstvideo" \
+  "https://www.youtube.com/watch?v=lQnpl1K8dVY" \
+  --download-sections "*01:00:00-01:02:00" \
+  -o - \
+  | ffmpeg -i pipe:0 \
+    -vf "select='gt(scene,0.3)',showinfo" -fps_mode vfr frames/frame_%04d.jpg
+
+
+yt-dlp -f "worstvideo" \
+  "https://www.youtube.com/watch?v=lQnpl1K8dVY" \
+  --download-sections "*01:00:00-01:02:00" \
+  -o - \
+  | ffmpeg -i pipe:0 \
+    -debug_ts -vf "select='gt(scene,0.3)',showinfo" -fps_mode vfr frames/frame_%04d.jpg
+
+
+yt-dlp -f "worstvideo" \
+  "https://www.youtube.com/watch?v=lQnpl1K8dVY" \
+  --download-sections "*01:00:00-01:02:00" \
+  -o - \
+  | ffmpeg -i pipe:0 \
+    -vf "select='gt(scene,0.3)',showinfo" -fps_mode vfr \
+    -pts_time 1 frames/frame-%04d-%06d.jpg

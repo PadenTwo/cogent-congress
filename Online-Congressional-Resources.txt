@@ -1,0 +1,31 @@
+Online-Congressional-Resources
+- https://www.ontheissues.org/about.htm
+
+- Congress (dot) Gov
+  - Cuellar, Henry 119th Congress Documents: https://www.congress.gov/congressional-record/congressional-record-index/119th-congress/1st-session/cuellar-henry-a-representative-from-texas/1937312?s=1&r=957
+  - Congressional Record Search: https://www.congress.gov/congressional-record
+  - bills-with-chamber-action: https://www.congress.gov/bills-with-chamber-action/browse-by-date
+  
+- House of Reps website
+  - https://www.house.gov/
+
+- Approp 
+  - schedule: https://appropriations.house.gov/schedule
+  - home: https://appropriations.house.gov/
+  - rss: https://appropriations.house.gov/rss.xml
+  - youtube: https://www.youtube.com/@HouseAppropriationsCommittee/playlists
+
+- Home page of house docs: https://docs.house.gov/
+  - US House Rep Repository
+    - approp RSS: https://docs.house.gov/Committee/RSS.ashx?Code=AP00
+    - APPROP: https://docs.house.gov/Committee/Committees.aspx?Code=AP00
+    - Document search: https://docs.house.gov/committee/search/
+  - bills to be considered on the floor
+    - this week: https://docs.house.gov/floor/
+ 
+ - Democrats Appropriations
+   - home: https://democrats-appropriations.house.gov/
+   - Cuellar Statement: https://democrats-appropriations.house.gov/news/statements/ranking-member-cuellar-statement-to-house-rules-committee-on-the-2024-homeland
+
+
+ 
